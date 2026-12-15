@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#fff1f3"/>
+      <stop offset="1" stop-color="#ffc9d3"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7a93"/>
+      <stop offset="1" stop-color="#e0245e"/>
+    </linearGradient>
+    <linearGradient id="bot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d11a52"/>
+      <stop offset="1" stop-color="#8e0f3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <!-- laser beam -->
+  <path d="M8 196 L72 150" stroke="#ff2d55" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <path d="M8 196 L72 150" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+  <!-- emitted light -->
+  <g stroke="#ff2d55" stroke-linecap="round" stroke-width="6" opacity=".7">
+    <path d="M200 70 L226 48"/><path d="M212 100 L240 92"/><path d="M186 46 L192 20"/>
+  </g>
+  <!-- gem: crown -->
+  <polygon points="78,92 178,92 206,128 50,128" fill="url(#top)"/>
+  <polygon points="78,92 128,92 106,128 50,128" fill="#ff9aae" opacity=".55"/>
+  <polygon points="128,92 178,92 206,128 150,128" fill="#c4124a" opacity=".35"/>
+  <!-- gem: pavilion -->
+  <polygon points="50,128 206,128 128,222" fill="url(#bot)"/>
+  <polygon points="50,128 106,128 128,222" fill="#b3123f" opacity=".55"/>
+  <polygon points="150,128 206,128 128,222" fill="#6d0a2c" opacity=".45"/>
+  <!-- outline -->
+  <polygon points="78,92 178,92 206,128 128,222 50,128" fill="none" stroke="#7a0b30" stroke-width="5" stroke-linejoin="round"/>
+  <!-- face -->
+  <ellipse cx="104" cy="146" rx="7" ry="9" fill="#2b0612"/>
+  <ellipse cx="152" cy="146" rx="7" ry="9" fill="#2b0612"/>
+  <circle cx="106.5" cy="142.5" r="2.6" fill="#fff"/>
+  <circle cx="154.5" cy="142.5" r="2.6" fill="#fff"/>
+  <path d="M114 162 Q128 177 142 162" fill="none" stroke="#2b0612" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="88" cy="162" rx="9" ry="5.5" fill="#ff9db5" opacity=".85"/>
+  <ellipse cx="168" cy="162" rx="9" ry="5.5" fill="#ff9db5" opacity=".85"/>
+  <!-- sparkle -->
+  <path d="M96 106 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z" fill="#fff" opacity=".95"/>
+</svg>

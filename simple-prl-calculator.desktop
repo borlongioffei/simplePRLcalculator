@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=A simple PRL calculator
+Comment=Ruby fluorescence pressure calculator for diamond anvil cells
+Exec=simple-prl-calculator
+Icon=simple-prl-calculator
+Terminal=false
+Categories=Science;Physics;
